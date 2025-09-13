@@ -1,0 +1,47 @@
+.app__PostDetail {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    
+  
+    .app__PostDetail-img {
+       height: 80%;
+
+    }
+  
+    .app__PostDetail-title {
+        margin-top: 10rem;
+        margin-bottom: 1rem;
+        
+    }
+  
+    .app__PostDetail-date {
+        color: grey;
+        margin-bottom: 1rem;
+      
+    }
+  
+    .app__PostDetail-body {
+      font-size: 17px;
+      text-align: left;
+      margin: 0rem 3rem 2rem 3rem;
+      padding: 4rem 3rem 3rem 4rem;
+
+    }
+  }
+  .img{
+      width: 400px;
+      height: 500px;
+      margin-left: 3rem;
+      margin-right: 5rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      
+  }
+  .content {
+      display: flex;
+      flex-direction: row;
+      margin-bottom: 2rem;
+  }

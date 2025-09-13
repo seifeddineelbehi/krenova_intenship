@@ -1,0 +1,9 @@
+export { default as About } from "./Home/About/About";
+export { default as Footer } from "./Home/Footer/Footer";
+export { default as Header } from "./Home/Header/Header";
+export { default as Testimonials } from "./Home/Testimonials/Testimonials";
+export { default as HomeStory } from "./Home/Story/Story";
+export { default as Team } from "./Home/Team/Team";
+export { default as Work } from "./Portfolio/Work/Work";
+export { default as Post } from "./Blog/Post/Post";
+export { default as OurStory } from "./Story/OurStory/OurStory";

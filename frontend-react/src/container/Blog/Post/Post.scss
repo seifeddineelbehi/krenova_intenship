@@ -1,0 +1,122 @@
+.app__Post{
+    flex: 1;
+    width: 100%;
+    flex-direction: column;
+}
+
+.app__Post-title{
+    font-size: 50px;
+    text-align: center;
+    margin-top: 10rem;
+    margin-right: 10rem;
+
+    @media screen and (max-width: 750px){
+        font-size: 35px;
+        margin-left: 2rem;
+        margin-bottom: 1rem;
+     }
+}
+
+//480px
+.Post-hr{
+    background-color: #ddd;
+    height: 1px;
+    width: 1000px;
+    margin: 1rem 3rem ;
+}
+
+
+.app__Post-profiles {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    flex-direction: row;
+    
+}
+.app__Post-item{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 2.5rem 1.5rem;
+    border-radius: 20px;
+
+
+    h2{
+        font-size: 25px;
+    }
+    .p-text{
+        color: grey;
+        margin-bottom: 1rem;
+
+    }
+
+
+    img{
+        width: 325px;
+        height: 200px;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        object-fit: cover;
+
+    }
+    @media screen and (min-width:2000px) {
+        width: 370px;
+        margin: 2rem 4rem;
+
+        img{
+            height:320px;
+            
+        }
+    }
+
+
+}
+
+.app__Post-button{
+    width: 80px;
+    height: 30px;
+    font-size: 17px;
+    font-weight: 700;
+    background-color: var(--blue-color);
+    border: none;
+    cursor: pointer;
+    transition: all 0.5s ease;
+    text-decoration: none;
+
+    &:hover{
+        color: var(--blue-bg);
+        
+
+    }
+}
+.app__Post-items{
+    margin: 0;
+    padding-left: 1rem;
+    padding-bottom: 1rem;
+    width: 325px;
+    height: 200px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background-color: var(--blue-color);
+    border: 1px solid #ddd;
+}
+.flech{
+    font-size: 17px;
+    margin-left: 0.5rem;
+    text-decoration: none;
+}
+.Post-p{
+    margin-left: 5rem;
+    margin-right: 0;
+    color: grey;
+    width: 400px;
+
+    @media screen and (max-width: 750px){
+        margin-left: 2rem;
+        margin-bottom: 1rem;
+        width: 700px;
+     }
+    
+}

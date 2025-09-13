@@ -1,0 +1,122 @@
+.app__Ourstory{
+
+    .app__Ourstory-photo{
+        width: 450px;
+        border-radius: 15px;
+    }
+
+    
+}
+.Ourstory-section{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+    margin: 4rem;
+    margin-top: 7rem;
+
+    h2{
+        margin-right: 3rem;
+        margin-top: 2rem;
+        font-size: 30px;
+    }
+
+    p{
+        width: 500px;
+        margin-right: 3rem;
+        margin-top: 2rem;
+        font-size: 18px;
+    }
+
+
+
+    .app__Ourstory-img{
+        width: 400px;
+        border-radius: 15px;
+    }
+}
+.section{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 4rem;
+
+    h2{
+        margin-left: 3rem;
+        margin-top: 2rem;
+        font-size: 30px;
+    }
+
+    p{
+        width: 500px;
+        margin-left: 3rem;
+        margin-top: 2rem;
+        font-size: 18px;
+    }
+}
+
+
+.footer{
+    background-color: var(--blue-color);
+    border-top: 1px solid #ddd;
+    display: flex;
+    flex-direction: row;
+    height: 6rem;
+    //justify-content: center;
+    align-items: center;
+    
+    .footer__blog{
+        margin-left: 3rem;
+        margin-right: 0rem;
+        width: 19rem;
+        height: 2.5rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .blog{
+            text-decoration: none;
+            font-weight: 550;
+            color:rgb(75, 74, 74);
+            
+
+        }
+    }
+
+    .socials{
+        width: 50rem;
+        height:6rem;
+        display: flex;
+        justify-content: center;
+        margin: 0 0 0 12.5rem;
+        align-items: center;
+        
+        
+    }
+    .footer__icon{
+        width: 130px;
+        height: 90px;
+        display: flex;
+        margin: 1rem 0.5rem;
+        
+    }
+}
+.footer__copy{
+    width: 21rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem 3rem 2rem 9rem;
+    
+
+    .copyrights{
+        font-weight: 550;
+        font-size: 15px;
+        color:rgb(75, 74, 74);
+    }
+}

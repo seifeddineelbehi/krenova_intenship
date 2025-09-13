@@ -1,0 +1,60 @@
+
+.app__story-info{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    text-align: left;
+
+    .app__story-title{
+        margin-top: 6rem;
+        margin-left: 5rem;
+        font-size: 40px;
+
+    }
+    
+    .app__story-photo{
+        width: 270px;
+        height: 450px;
+        display: block;
+        margin-top: 4rem;
+
+    }
+
+    .app__story-p{
+        margin: 3rem 7rem 2rem 5rem;
+        text-align: left;
+        font-size: 20px;
+        width: 500px;
+        display: flex;
+        height: 230px;
+    }
+
+    .app__story-button{
+        margin-left: 5rem;
+        margin-top: -1rem;
+        width: 150px;
+        height: 40px;
+        font-size: 15px;
+        background-color: var(--blue-color);
+        border-radius: 5px;
+        border: 1px solid #ddd;
+        cursor: pointer;
+        transition: all 0.5s ease;
+
+
+        &:hover{
+            background-color: #ddd;
+            color: var(--blue-bg);
+            width: 155px;
+            height: 45px;
+
+        }
+    }
+    
+}
+
+    
+
+
+

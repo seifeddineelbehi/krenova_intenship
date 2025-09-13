@@ -1,0 +1,75 @@
+.app__Team{
+    flex: 1;
+    width: 100%;
+    flex-direction: column;
+
+    @media screen and (max-width:750px) {
+        margin: 2rem 4rem;
+        height: 900px;
+    }
+
+    
+}
+
+.app__Team-title{
+    font-size: 50px;
+    margin-bottom: -1rem;
+    margin-top: 3em;
+    text-align: center;
+}
+.Team-hr{
+    background-color: #ddd;
+    height: 1px;
+    width: 1200px;
+    margin-top: 2rem;
+    margin-left: 5rem;
+}
+
+
+.app__Team-profiles {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    flex-direction: row;
+    height: 430px;
+    
+}
+.app__Team-item{
+    width: 180px;
+    height: 290px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    margin: 4rem 1rem 5rem 2rem;
+    padding: 1.5rem 1.5rem;
+    background-color: var(--blue-color);
+    border-radius: 10px;
+    border: 1px solid #ddd;
+
+
+    .p-text{
+        color: grey;
+    }
+
+
+    img{
+        width: 130px;
+        height: 140px;
+        border-radius: 15px;
+        object-fit: cover;
+
+    }
+    @media screen and (min-width:2000px) {
+        width: 370px;
+        margin: 2rem 4rem;
+
+        img{
+            height:320px;
+            
+        }
+    }
+    
+
+}
